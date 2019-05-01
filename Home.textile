@@ -1,6 +1,6 @@
 Welcome to the Infosec_Reference wiki!
 ## Infosec_Reference
-### Goal:
+ Goal:
 
 * Be an awesome Information Security Reference ballot_box_with_check
 * List of techinques, tools and tactics to learn from/reference. ballot_box_with_check
@@ -9,18 +9,18 @@ Welcome to the Infosec_Reference wiki!
 * 'if you give a man a fish he is hungry again in an hour. If you teach him to catch a fish you do him a good turn.'
 * Always accepting more links/stuff. Feel free to make a pull request or complaint.
 
-### Why Do You Care?
+ Why Do You Care?
 
 * Don't have to constantly google for tools/reminder.
 * Easily browsable list of tools, techniques, papers, and research in all sorts of areas.
 * Want to read some good info.
 
-### Why Do I Care?
+ Why Do I Care?
 
 * I do this as a resource for myself(to teach others from) and offer it publicly as a way of giving back to the general community.
 * To be clear, these aren't personal notes. I keep this repo maintained as a way of having pointers to information that I feel help build someone's skillset or increase understanding of attacks/methods/defenses.
 
-## Index - Table of Contents
+ Index - Table of Contents
 
 Pre-ATT&CK    
 ATT&CK Stuff 
